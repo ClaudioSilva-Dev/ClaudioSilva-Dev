@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[https://github-profile-trophy.vercel.app/?username=ClaudioSilva-Dev](https://profile-summary-for-github.com/user/ClaudioSilva-Dev)
+<img src="[https://github-profile-trophy.vercel.app/?username=ClaudioSilva-Dev](https://profile-summary-for-github.com/user/ClaudioSilva-Dev)"/>
